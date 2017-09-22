@@ -7,14 +7,14 @@ This extension is for Java applications using the "Eclipse Link" framework (org.
 The extension will create objects and links as described below. 
 
 ## Objects 
-* SQL Named Queries: based on the @NamedQuery annotations found in the code
+* SQL Named Queries: based on the @NamedQuery annotations found in the code.
 
 ## Links 
 * Entity Java Class -> Database Table: based on the @Table annotations found in the code
 
-Furthermore, as CAST AIP will analyze the SQL contained in the SQL Named Queries created by this extension, links from the SQL Named Queries to the used database artifacts (tables, views ...etc) will be created (assuming there is a JEE-to-DB dependency available).
+Furthermore, based on the SQL contained in the created SQL Named Queries, links to the used database artifacts (tables, views ...etc) will also get created, assuming there is an appropriate dependency available, like for instance a JEE-to-DB one.
 
-Note that additional configuration steps, like the creation of a custom reference pattern dependency, may be needed so that links targetting the SQL Named Queries get created.
+Additional configuration steps, like the creation of a custom reference pattern dependency, may be needed so that links targetting the SQL Named Queries get created.
 
 # Compatibility
 
