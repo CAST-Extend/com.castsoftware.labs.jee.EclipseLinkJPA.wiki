@@ -12,9 +12,9 @@ The extension will create objects and links as described below.
 ## Links 
 * Entity Java Class -> Database Table: based on the @Table annotations found in the code
 
-Furthermore, CAST AIP will analyze the SQL code contained in the SQL Named Queries created by this extension. This will lead to the creation of links from the SQL Named Queries to the used database artifacts (tables, views ...etc), assuming there is a JEE-to-DB dependency defined.
+Furthermore, as CAST AIP will analyze the SQL contained in the SQL Named Queries created by this extension, links from the SQL Named Queries to the used database artifacts (tables, views ...etc) will be created (assuming there is a JEE-to-DB dependency available).
 
-Note that additional configuration steps, like the creation of a custom reference pattern dependency, may be needed so that links targetting the SQL Named Queries objects are getting created.
+Note that additional configuration steps, like the creation of a custom reference pattern dependency, may be needed so that links targetting the SQL Named Queries get created.
 
 # Compatibility
 
