@@ -5,13 +5,13 @@ It will parse @Table and @NamedQuery annotations in Java files to try and create
 
 # What results can you expect?
 
-This extension will create some artifacts and links as described below. 
-
-## Links 
-* Entity Java Class -> Database Table: based on the @Table annotations found in the code
+This extension will create objects and links as described below. 
 
 ## Objects 
 * SQL Named Queries: based on the @NamedQuery annotations found in the code
+
+## Links 
+* Entity Java Class -> Database Table: based on the @Table annotations found in the code
 
 Furthermore, the CAST Analysis will automatically parse the SQL source code contained in the SQL Named Queries created by this extension. This will leasd to the creation of links from the SQL Named Queries to the used database artifacts (tables, views ...etc).
 
