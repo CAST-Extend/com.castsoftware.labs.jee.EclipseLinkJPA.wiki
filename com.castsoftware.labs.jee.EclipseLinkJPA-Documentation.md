@@ -16,5 +16,13 @@ Furthermore, CAST AIP will automatically analyze the SQL code contained in the S
 
 Note that additional configuration steps (like the creation of a custom reference pattern based dependency) may be needed so that links going to the SQL Named Queries objects are getting created.
 
+# Compatibility
+
+CAST AIP >= 8.1
+
+# Supported DBMS servers
+
+Developped and tested on CAST Storage Service only.
+
 # Resources
 The extension is relying on plyj (https://github.com/musiKk/plyj).
