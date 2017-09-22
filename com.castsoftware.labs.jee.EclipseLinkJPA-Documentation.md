@@ -1,6 +1,6 @@
 # Description
 
-This extension is for Java applications and is meant to provide some support of the "Eclipse Link" framework (org.eclipse.persistence).
+This extension is for Java applications using the "Eclipse Link" framework (org.eclipse.persistence) and is meant to provide some support of this framework.
 
 # What results can you expect?
 
